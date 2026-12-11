@@ -1,6 +1,6 @@
 function setup() {
   createCanvas(windowWidth, windowHeight);
-  song = loadSound("/CAPSULAS_MP3/cs19_65I4.mp3", loaded);
+  song = loadSound("/capsulas-sonoras/CAPSULAS_MP3/cs19_65I4.mp3", loaded);
   controladores();
 
   //for bubbles
